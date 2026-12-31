@@ -39,23 +39,24 @@ Open Architecture Nigeria is an open-source initiative promoting accessible arch
 
 ## Available Architectural Details
 
+
+## Available Architectural Details
+
 ### D01 – Single Leaf Door Detail
 
 **Drawing Reference:** D01
 
-**File:** D01_single_leaf_door_detail_V2.dxf.dwg
-
 **Category:** Door Construction Details
 
 **Description:**
-A technical architectural drawing illustrating a
-single-leaf internal door, frame dimensions,
-door swing and basic construction information.
 
-**Format:** DWG / DXF-compatible
+An architectural drawing illustrating a single-leaf door, including its elevation, plan, door swing, frame relationship and indicative construction dimensions.
+
+**Available Downloads:**
+
+- [Download Editable DWG Drawing](./D01_single_leaf_door_detail_V2.dxf.dwg)
+- [Download PDF Drawing](./D01_single_leaf_door_detail_V2.pdf)
 
 **Status:** Educational resource – preliminary.
 
-**Download:** [Download Drawing](./D01_single_leaf_door_detail_V2.dxf.dwg)
-
----
+**Important:** Dimensions are illustrative. Verify all dimensions, construction requirements and applicable regulations before using this detail in a project.
