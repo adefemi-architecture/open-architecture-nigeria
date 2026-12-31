@@ -60,3 +60,18 @@ An architectural drawing illustrating a single-leaf door, including its elevatio
 **Status:** Educational resource – preliminary.
 
 **Important:** Dimensions are illustrative. Verify all dimensions, construction requirements and applicable regulations before using this detail in a project.
+Architectural Details
+
+D01 – Single-Leaf Door Detail
+
+An illustrative architectural drawing showing a standard single-leaf door, including elevation, plan detail, frame opening and general construction notes.
+
+Drawing information
+
+- Drawing reference: D01
+- Category: Doors and Openings
+- Format: PDF
+- Status: Educational / Preliminary
+- Units: Millimetres (mm)
+
+"View and Download Single-Leaf Door Detail (PDF)" (architectural-details/D01_single_leaf_door_detail_V2.dxf.pdf)
