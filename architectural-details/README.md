@@ -35,3 +35,27 @@ Architects, architectural students, educators and other built-environment profes
 ### Project
 
 Open Architecture Nigeria is an open-source initiative promoting accessible architectural knowledge, technical learning and professional collaboration.
+---
+
+## Available Architectural Details
+
+### D01 – Single Leaf Door Detail
+
+**Drawing Reference:** D01
+
+**File:** D01_single_leaf_door_detail_V2.dxf.dwg
+
+**Category:** Door Construction Details
+
+**Description:**
+A technical architectural drawing illustrating a
+single-leaf internal door, frame dimensions,
+door swing and basic construction information.
+
+**Format:** DWG / DXF-compatible
+
+**Status:** Educational resource – preliminary.
+
+**Download:** [Download Drawing](./D01_single_leaf_door_detail_V2.dxf.dwg)
+
+---
