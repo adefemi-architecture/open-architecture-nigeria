@@ -55,7 +55,7 @@ An architectural drawing illustrating a single-leaf door, including its elevatio
 **Available Downloads:**
 
 - [Download Editable DWG Drawing](./D01_single_leaf_door_detail_V2.dxf.dwg)
-- [Download PDF Drawing](./D01_single_leaf_door_detail_V2.pdf)
+  
 
 **Status:** Educational resource – preliminary.
 
