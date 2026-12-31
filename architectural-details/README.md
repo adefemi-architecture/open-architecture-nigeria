@@ -74,4 +74,4 @@ Drawing information
 - Status: Educational / Preliminary
 - Units: Millimetres (mm)
 
-"View and Download Single-Leaf Door Detail (PDF)" (architectural-details/D01_single_leaf_door_detail_V2.dxf.pdf)
+[View and Download Single-Leaf Door Detail (PDF)](architectural-details/D01_single_leaf_door_detail_V2.dxf.pdf)
